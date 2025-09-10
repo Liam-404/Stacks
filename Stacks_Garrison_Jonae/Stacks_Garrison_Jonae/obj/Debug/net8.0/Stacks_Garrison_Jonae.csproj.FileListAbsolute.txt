@@ -1,0 +1,14 @@
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.AssemblyInfoInputs.cache
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.AssemblyInfo.cs
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.csproj.CoreCompileInputs.cache
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\bin\Debug\net8.0\Stacks_Garrison_Jonae.exe
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\bin\Debug\net8.0\Stacks_Garrison_Jonae.deps.json
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\bin\Debug\net8.0\Stacks_Garrison_Jonae.runtimeconfig.json
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\bin\Debug\net8.0\Stacks_Garrison_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\bin\Debug\net8.0\Stacks_Garrison_Jonae.pdb
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\refint\Stacks_Garrison_Jonae.dll
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.pdb
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\Stacks_Garrison_Jonae.genruntimeconfig.cache
+C:\Users\JONAEGARRISON\source\repos\Stacks_Garrison_Jonae\Stacks_Garrison_Jonae\obj\Debug\net8.0\ref\Stacks_Garrison_Jonae.dll
